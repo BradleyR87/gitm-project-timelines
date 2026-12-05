@@ -83,7 +83,6 @@ body {
   gap: 40px;
   flex-wrap: wrap;
 }
-.header-left {}
 .header-eyebrow {
   font-family: 'JetBrains Mono', monospace;
   font-size: 10px;
@@ -523,34 +522,34 @@ body {
 <div class="header">
   <div class="header-inner">
     <div class="header-left">
-      <div class="header-eyebrow">Project Delivery Plan · 16 Weeks</div>
+      <div class="header-eyebrow">Project Delivery Plan · 17 Weeks</div>
       <h1>GITM <em>&amp;</em> PAS<br>Platform Roadmap</h1>
-      <p class="header-sub">A phased delivery plan across 8 sprints. The Partner Portal is available for your review at Week 4, before the platform goes live. Every phase is deployed to a staging environment for your approval before release.</p>
+      <p class="header-sub">A phased delivery plan across 8 sprints. The Partner Portal is available for your review at Week 5, before the platform goes live. Every phase is deployed to a staging environment for your approval before release.</p>
     </div>
     <div class="header-milestones">
       <div class="ms-pill">
         <div class="ms-pill-dot" style="background:#5B8AF0"></div>
-        <div class="ms-pill-week">Week 4</div>
+        <div class="ms-pill-week">Week 5</div>
         <div class="ms-pill-label">Partner Portal — client review</div>
       </div>
       <div class="ms-pill">
         <div class="ms-pill-dot" style="background:#3CB871"></div>
-        <div class="ms-pill-week">Week 6</div>
+        <div class="ms-pill-week">Week 7</div>
         <div class="ms-pill-label">GITM live — revenue begins</div>
       </div>
       <div class="ms-pill">
         <div class="ms-pill-dot" style="background:#3CB871"></div>
-        <div class="ms-pill-week">Week 9</div>
+        <div class="ms-pill-week">Week 10</div>
         <div class="ms-pill-label">Client &amp; Admin portals — review</div>
       </div>
       <div class="ms-pill">
         <div class="ms-pill-dot" style="background:#E8A830"></div>
-        <div class="ms-pill-week">Week 11</div>
+        <div class="ms-pill-week">Week 12</div>
         <div class="ms-pill-label">PAS live — revenue begins</div>
       </div>
       <div class="ms-pill">
         <div class="ms-pill-dot" style="background:#C23B5A"></div>
-        <div class="ms-pill-week">Week 16</div>
+        <div class="ms-pill-week">Week 17</div>
         <div class="ms-pill-label">Full platform delivered</div>
       </div>
     </div>
@@ -589,7 +588,7 @@ body {
             <p style="margin-bottom:10px"><strong style="color:var(--ink)">How this works</strong></p>
             <p style="margin-bottom:10px">Every phase ends with a deployment to your staging environment. You review what's been built and give sign-off before it goes live.</p>
             <p style="margin-bottom:10px"><strong style="color:var(--ink)">GITM &amp; PAS</strong></p>
-            <p>Both platforms are built and delivered within the 16-week plan. GITM is the priority — the Partner Portal, lead engine, and credit system are live first. PAS follows, accelerated by shared foundations already in place.</p>
+            <p>Both platforms are built and delivered within the 17-week plan. GITM is the priority — the Partner Portal, lead engine, and credit system are live first. PAS follows, accelerated by shared foundations already in place.</p>
           </div>
         </div>
       </div>
@@ -609,33 +608,33 @@ body {
 <!-- ── Footer ─────────────────────────────────────────────────────── -->
 <div class="footer">
   <div class="footer-note"><strong>Staging environments:</strong> A dedicated preview environment mirrors production throughout. You review and approve every phase before anything goes live — no surprises.</div>
-  <div class="footer-note"><strong>Portal-first delivery:</strong> The Partner Portal is the first thing completed and shared with you for review (Week 4), so you can experience the core product before the platform launches.</div>
-  <div class="footer-note"><strong>GITM &amp; PAS:</strong> Both platforms are included in the 16-week plan. They share common foundations which means PAS is delivered faster without compromising quality on either product.</div>
+  <div class="footer-note"><strong>Portal-first delivery:</strong> The Partner Portal is the first thing completed and shared with you for review (Week 5), so you can experience the core product before the platform launches.</div>
+  <div class="footer-note"><strong>GITM &amp; PAS:</strong> Both platforms are included in the 17-week plan. They share common foundations which means PAS is delivered faster without compromising quality on either product.</div>
   <div class="footer-note"><strong>Messaging &amp; Matching:</strong> The underlying infrastructure for messaging and the matching engine is in place from day one. The full interface is delivered in the final sprint once all other portals are complete and tested.</div>
 </div>
 
 </div>
 
 <script>
-const WEEKS = 16;
+const WEEKS = 17;
 
 // Sprint definitions — client-friendly labels, no mention of AI or compression
 const sprintDefs = [
-  { id:1, label:"Sprint 1", start:0,   end:2,   weeks:"Wk 1–2",   cls:"sband-1",
-    detail:{ title:"Sprint 1 — Platform Foundations", body:"Everything is set up and ready to build on. Servers are configured, security is in place, databases are ready, and the underlying architecture that powers both GITM and PAS is established. Login and access controls are live for all three portals.", features:["Production server setup (GITM + PAS)","Staging preview environment configured","All portal access controls and login","Database structure for all features","Security configuration"], sprint:"Weeks 1–2" }},
-  { id:2, label:"Sprint 2", start:2,   end:5,   weeks:"Wk 2–5",   cls:"sband-2",
-    detail:{ title:"Sprint 2 & 3 — Partner Portal", body:"The complete Partner Portal is built. Partners can apply to join the platform, go through the approval process, and access their dashboard. The tier system (Presence, Access, Growth) is fully operational, controlling what each partner sees. Credits and Stripe payments are ready.", features:["Partner application form (public)","Admin approval pipeline (5-step)","Partner codes and salesperson attribution","Tier system: Presence / Access / Growth","Partner dashboard and profile management","Credit purchasing via Stripe"], sprint:"Weeks 2–5" }},
-  { id:3, label:"Sprint 3", start:2,   end:5,   weeks:"Wk 2–5",   cls:"sband-2", skip:true },
-  { id:4, label:"Sprint 4", start:5,   end:6.5, weeks:"Wk 5–6",   cls:"sband-1",
-    detail:{ title:"Sprint 4 — Lead Engine & GITM Launch", body:"The lead intake form goes live, allowing clients to submit project requests. The admin team can receive, review, and match leads to partners. The full commercial loop is operational — this is when GITM goes live.", features:["Client lead intake form (public)","Admin lead management and matching","Lead status pipeline and notifications","Partner lead feed with tier-based access","GITM goes live — revenue can begin"], sprint:"Weeks 5–6" }},
-  { id:5, label:"Sprint 5", start:6.5, end:9.5, weeks:"Wk 6–9",   cls:"sband-3",
-    detail:{ title:"Sprint 5 — Client Portal, Reviews & Milestones", body:"Clients get their own portal where they can track their request status, see matched partners, and communicate with the GITM team. The review system goes live, and automated follow-up check-ins are set up so nothing falls through the cracks.", features:["Full client portal with request tracking","Five-step pipeline status display","Matched partner cards with ratings","Review submission and moderation","Automated Day 3 and Day 30 check-ins"], sprint:"Weeks 6–9" }},
-  { id:6, label:"Sprint 6", start:9.5, end:11,  weeks:"Wk 9–11",  cls:"sband-4",
-    detail:{ title:"Sprint 6 — Admin Console & PAS Setup", body:"The full Admin Console is complete — sales attribution, performance dashboards, MRR tracking, and platform health. Simultaneously, the PAS platform infrastructure is set up and the Odoo integration is built.", features:["Admin dashboard and performance reporting","Sales attribution and code registry","MRR tracking per salesperson (CSV export)","PAS platform and Odoo two-way sync","PAS staging environment ready"], sprint:"Weeks 9–11" }},
-  { id:7, label:"Sprint 7", start:11,  end:14.5,weeks:"Wk 11–14", cls:"sband-3",
-    detail:{ title:"Sprint 7 — PAS Partner Portal & Lead Engine", body:"The PAS platform goes live. Partners are invited directly from Odoo, leads are BANT-qualified before reaching partners, Gold partners get priority access, and Platinum partners have reserved top-tier opportunities.", features:["Invite-only PAS partner onboarding","BANT-qualified leads (Budget, Authority, Needs, Timeline)","Gold 24-hour priority lead access","Platinum reserved opportunities","PAS credit system and purchasing","PAS goes live — revenue can begin"], sprint:"Weeks 11–14" }},
-  { id:8, label:"Sprint 8", start:14.5,end:16,  weeks:"Wk 14–16", cls:"sband-1",
-    detail:{ title:"Sprint 8 — Messaging, Matching & Full Delivery", body:"The in-platform messaging system and full matching engine interface are delivered. Both platforms are security-tested and load-tested. The complete platform — all features across both GITM and PAS — is handed over.", features:["In-platform messaging (GITM and PAS)","Full matching engine interface","Security audit and load testing","Sales dashboards finalised","Full platform handover — all features live"], sprint:"Weeks 14–16" }},
+  { id:1, label:"Sprint 1", start:1,   end:3,   weeks:"Wk 2–3",   cls:"sband-1",
+    detail:{ title:"Sprint 1 — Platform Foundations", body:"Everything is set up and ready to build on. Servers are configured, security is in place, databases are ready, and the underlying architecture that powers both GITM and PAS is established. Login and access controls are live for all three portals.", features:["Production server setup (GITM + PAS)","Staging preview environment configured","All portal access controls and login","Database structure for all features","Security configuration"], sprint:"Weeks 2–3" }},
+  { id:2, label:"Sprint 2", start:3,   end:6,   weeks:"Wk 3–6",   cls:"sband-2",
+    detail:{ title:"Sprint 2 & 3 — Partner Portal", body:"The complete Partner Portal is built. Partners can apply to join the platform, go through the approval process, and access their dashboard. The tier system (Presence, Access, Growth) is fully operational, controlling what each partner sees. Credits and Stripe payments are ready.", features:["Partner application form (public)","Admin approval pipeline (5-step)","Partner codes and salesperson attribution","Tier system: Presence / Access / Growth","Partner dashboard and profile management","Credit purchasing via Stripe"], sprint:"Weeks 3–6" }},
+  { id:3, label:"Sprint 3", start:3,   end:6,   weeks:"Wk 3–6",   cls:"sband-2", skip:true },
+  { id:4, label:"Sprint 4", start:6,   end:7.5, weeks:"Wk 6–7",   cls:"sband-1",
+    detail:{ title:"Sprint 4 — Lead Engine & GITM Launch", body:"The lead intake form goes live, allowing clients to submit project requests. The admin team can receive, review, and match leads to partners. The full commercial loop is operational — this is when GITM goes live.", features:["Client lead intake form (public)","Admin lead management and matching","Lead status pipeline and notifications","Partner lead feed with tier-based access","GITM goes live — revenue can begin"], sprint:"Weeks 6–7" }},
+  { id:5, label:"Sprint 5", start:7.5, end:10.5, weeks:"Wk 7–10",   cls:"sband-3",
+    detail:{ title:"Sprint 5 — Client Portal, Reviews & Milestones", body:"Clients get their own portal where they can track their request status, see matched partners, and communicate with the GITM team. The review system goes live, and automated follow-up check-ins are set up so nothing falls through the cracks.", features:["Full client portal with request tracking","Five-step pipeline status display","Matched partner cards with ratings","Review submission and moderation","Automated Day 3 and Day 30 check-ins"], sprint:"Weeks 7–10" }},
+  { id:6, label:"Sprint 6", start:10.5, end:12,  weeks:"Wk 10–12",  cls:"sband-4",
+    detail:{ title:"Sprint 6 — Admin Console & PAS Setup", body:"The full Admin Console is complete — sales attribution, performance dashboards, MRR tracking, and platform health. Simultaneously, the PAS platform infrastructure is set up and the Odoo integration is built.", features:["Admin dashboard and performance reporting","Sales attribution and code registry","MRR tracking per salesperson (CSV export)","PAS platform and Odoo two-way sync","PAS staging environment ready"], sprint:"Weeks 10–12" }},
+  { id:7, label:"Sprint 7", start:12,  end:15.5,weeks:"Wk 12–15", cls:"sband-3",
+    detail:{ title:"Sprint 7 — PAS Partner Portal & Lead Engine", body:"The PAS platform goes live. Partners are invited directly from Odoo, leads are BANT-qualified before reaching partners, Gold partners get priority access, and Platinum partners have reserved top-tier opportunities.", features:["Invite-only PAS partner onboarding","BANT-qualified leads (Budget, Authority, Needs, Timeline)","Gold 24-hour priority lead access","Platinum reserved opportunities","PAS credit system and purchasing","PAS goes live — revenue can begin"], sprint:"Weeks 12–15" }},
+  { id:8, label:"Sprint 8", start:15.5,end:17,  weeks:"Wk 15–17", cls:"sband-1",
+    detail:{ title:"Sprint 8 — Messaging, Matching & Full Delivery", body:"The in-platform messaging system and full matching engine interface are delivered. Both platforms are security-tested and load-tested. The complete platform — all features across both GITM and PAS — is handed over.", features:["In-platform messaging (GITM and PAS)","Full matching engine interface","Security audit and load testing","Sales dashboards finalised","Full platform handover — all features live"], sprint:"Weeks 15–17" }},
 ];
 
 // Tracks — no AI mentions, clean client language
@@ -643,86 +642,95 @@ const tracks = [
   { section: "Platform foundations", dot: "#94A3B8" },
 
   { label:"Infrastructure", sub:"Servers · Security · Staging",
-    bars:[{ w1:0, w2:2, cls:"b-infra", text:"Infrastructure & security",
+    bars:[{ w1:1, w2:3, cls:"b-infra", text:"Infrastructure & security",
       title:"Infrastructure & Security Setup",
       body:"Production servers for both GITM and PAS are configured. The staging preview environment is set up so you can review every phase before it goes live. Security is hardened from day one — database access is locked, automated backups are running, and all connections are SSL-encrypted.",
       features:["Production server configuration","Staging preview environment (GITM + PAS)","Database security and backups","SSL encryption on all connections","Stripe account and payment infrastructure"],
-      sprint:"Sprint 1 — Weeks 1–2", badge:"Foundations", badgeCls:"b-infra"
+      sprint:"Sprint 1 — Weeks 2–3", badge:"Foundations", badgeCls:"b-infra"
+    }]
+  },
+
+  { label:"Website updates, blog + SEO", sub:"Website refresh · Content · Search visibility",
+    bars:[{ w1:0, w2:1, cls:"b-pkg", text:"Website updates, blog + SEO",
+      title:"Website Updates, Blog + SEO",
+      body:"In the first week, we complete website updates, prepare the first blog content, and set up SEO foundations so visibility starts improving before the core platform releases.",
+      features:["Website content and page updates","Blog structure and first article draft","On-page SEO setup (titles, metadata, headings)","Initial keyword mapping and internal links"],
+      sprint:"Week 1", badge:"Marketing foundation", badgeCls:"b-pkg"
     }]
   },
 
   { label:"Shared foundations", sub:"Powers both GITM & PAS",
-    bars:[{ w1:0, w2:3, cls:"b-pkg", text:"Shared platform foundation",
+    bars:[{ w1:1, w2:4, cls:"b-pkg", text:"Shared platform foundation",
       title:"Shared Platform Foundation",
       body:"The core logic that powers both GITM and PAS — credits, reviews, automated check-ins, and messaging infrastructure — is built once and shared between both platforms. This means PAS is delivered faster and both products stay consistent and maintainable.",
       features:["Credit and payment system (shared)","Review and rating system (shared)","Automated milestone check-ins (shared)","Messaging infrastructure (shared)","Consistent experience across GITM and PAS"],
-      sprint:"Sprint 1–2 — Weeks 1–3", badge:"Foundation", badgeCls:"b-pkg"
+      sprint:"Sprint 1–2 — Weeks 2–4", badge:"Foundation", badgeCls:"b-pkg"
     }]
   },
 
   { label:"Portal access", sub:"Login · Roles · Security",
-    bars:[{ w1:0, w2:2, cls:"b-lead", text:"Access controls",
+    bars:[{ w1:1, w2:3, cls:"b-lead", text:"Access controls",
       title:"Portal Access & Login",
       body:"Secure login is set up for all three portals — Admin, Partner, and Client. Each user type sees only what they're meant to see. The Partner invite flow is built from day one so PAS invite-only onboarding works without any additional setup.",
       features:["Admin, Partner, and Client login","Role-based access (each portal sees its own view)","Secure session management","Partner invite flow ready for PAS"],
-      sprint:"Sprint 1 — Weeks 1–2", badge:"Security", badgeCls:"b-lead"
+      sprint:"Sprint 1 — Weeks 2–3", badge:"Security", badgeCls:"b-lead"
     }]
   },
 
   { label:"Messaging infrastructure", sub:"Ready from day one — UI in Sprint 8",
-    bars:[{ w1:0, w2:2, cls:"b-struct", text:"Messaging ready (infrastructure)",
+    bars:[{ w1:1, w2:3, cls:"b-struct", text:"Messaging ready (infrastructure)",
       title:"Messaging — Infrastructure Ready from Day One",
       body:"The database structure and server connections for the messaging system are in place from the very start of the project. This means the full messaging interface, delivered in Sprint 8, slots straight in without any delay. The platform is designed for this from day one.",
-      features:["Database structure in place Week 1","Server connections configured","Full messaging UI delivered Sprint 8","No retrofit needed — designed-in from the start"],
-      sprint:"Sprint 1 — Week 1 (infrastructure)", badge:"Infrastructure", badgeCls:"b-struct",
-      gate:{ title:"Why this is done first", body:"Setting up the foundations in Week 1 means the messaging interface can be built and delivered cleanly in Sprint 8 without any delays or rework." }
+      features:["Database structure in place Week 2","Server connections configured","Full messaging UI delivered Sprint 8","No retrofit needed — designed-in from the start"],
+      sprint:"Sprint 1 — Week 2 (infrastructure)", badge:"Infrastructure", badgeCls:"b-struct",
+      gate:{ title:"Why this is done first", body:"Setting up the foundations in Week 2 means the messaging interface can be built and delivered cleanly in Sprint 8 without any delays or rework." }
     }]
   },
 
   { section: "GITM — Partner Portal", dot: "#0F6B5A" },
 
   { label:"Partner onboarding", sub:"Application · Approval · Codes",
-    bars:[{ w1:1.5, w2:3.5, cls:"b-partner", text:"Partner application & approval",
+    bars:[{ w1:2.5, w2:4.5, cls:"b-partner", text:"Partner application & approval",
       title:"Partner Application & Approval",
       body:"Partners apply through a public form. The admin team reviews applications through a structured pipeline: Pending → Under Review → Salesperson Assigned → Approved → Invoice Sent. Referral codes are automatically detected and matched. Once approved, partners receive a welcome email with their login details.",
       features:["Public partner application form","Five-step admin approval pipeline","Referral code auto-detection and matching","Partner code generation (e.g. GITMHannyAcme)","Automatic welcome email on approval","Salesperson attribution — required before approval"],
-      sprint:"Sprint 2 — Weeks 2–3", badge:"Partner Portal", badgeCls:"b-partner"
+      sprint:"Sprint 2 — Weeks 3–4", badge:"Partner Portal", badgeCls:"b-partner"
     }]
   },
 
   { label:"Tiers & lead feed", sub:"Presence · Access · Growth",
-    bars:[{ w1:1.5, w2:3.5, cls:"b-partner", text:"Tiers + lead feed",
+    bars:[{ w1:2.5, w2:4.5, cls:"b-partner", text:"Tiers + lead feed",
       title:"Partner Tiers & Lead Feed",
       body:"The three-tier system controls what each partner sees and purchases. Presence partners see a limited view to encourage upgrade. Access partners see full lead details. Growth partners see full details with a 10% discount automatically applied. Tier is set by the admin team and reflected across the portal instantly.",
       features:["Three-tier system: Presence / Access / Growth","Presence: limited view to encourage upgrade","Access: full lead details and purchase","Growth: full details + 10% discount applied","Tier reflected across portal in real time","Renewal date shown in partner header"],
-      sprint:"Sprint 2 — Weeks 2–3", badge:"Partner Portal", badgeCls:"b-partner"
+      sprint:"Sprint 2 — Weeks 3–4", badge:"Partner Portal", badgeCls:"b-partner"
     }]
   },
 
   { label:"Dashboard & profile", sub:"Credits · Stats · Profile",
-    bars:[{ w1:3.5, w2:5, cls:"b-partner", text:"Dashboard & profile",
+    bars:[{ w1:4.5, w2:6, cls:"b-partner", text:"Dashboard & profile",
       title:"Partner Dashboard & Profile",
       body:"The partner dashboard shows credit balance, active leads, tier status, and renewal date at a glance. Partners can edit their own profile — category, geography, budget range, and description — directly on the page without navigating to a separate form. Profile completeness is shown as a prompt to complete their listing.",
       features:["Credit balance (prominent stat card)","Active leads and tier badge","Subscription renewal date","Inline profile editing — no separate form","Category, geography, budget, description","Profile completeness indicator","Growth tier: booked calls preview"],
-      sprint:"Sprint 3 — Weeks 3–5", badge:"Partner Portal", badgeCls:"b-partner"
+      sprint:"Sprint 3 — Weeks 4–6", badge:"Partner Portal", badgeCls:"b-partner"
     }]
   },
 
   { label:"Credits & payments", sub:"Stripe · Bundles · Ledger",
-    bars:[{ w1:3.5, w2:5, cls:"b-credit", text:"Credits & Stripe payments",
+    bars:[{ w1:4.5, w2:6, cls:"b-credit", text:"Credits & Stripe payments",
       title:"Credit System & Stripe Payments",
       body:"Partners purchase credit bundles (£500, £1,000, £2,000) through a secure Stripe checkout. The Growth tier discount is applied automatically at purchase — partners see the crossed-out price and their discounted total. Every credit movement is logged with a full transaction history. Partners spend credits to unlock lead details.",
       features:["Credit bundles: £500 / £1,000 / £2,000","Secure Stripe checkout","Growth tier 10% discount — applied automatically","Full transaction history and ledger","Lead purchase: credit cost shown before confirming","Admin can manually adjust credit balance"],
-      sprint:"Sprint 3 — Weeks 3–5", badge:"Credits", badgeCls:"b-credit"
+      sprint:"Sprint 3 — Weeks 4–6", badge:"Credits", badgeCls:"b-credit"
     }]
   },
 
   { label:"→ Client review #1", sub:"Partner Portal to staging",
-    gate:true, bars:[{ w1:3.5, w2:5, gateCls:"gate-review", text:"Your review — Partner Portal (Wk 4)",
+    gate:true, bars:[{ w1:4.5, w2:6, gateCls:"gate-review", text:"Your review — Partner Portal (Wk 5)",
       title:"Client Review #1 — Partner Portal",
       body:"The complete GITM Partner Portal is deployed to your staging environment. You can log in as each tier (Presence, Access, Growth), test the onboarding flow, try the lead feed, purchase test credits, and review the dashboard. Nothing goes live until you approve.",
       features:["Full Partner Portal available on staging","Test all three tier experiences","Partner onboarding and approval flow","Dashboard, profile, credit purchasing","Approval required before platform launches"],
-      sprint:"End of Sprint 3 — Week 4", badge:"Your review", badgeCls:"gate-review",
+      sprint:"End of Sprint 3 — Week 5", badge:"Your review", badgeCls:"gate-review",
       gate:{ title:"Staging environment", body:"staging.globalitmarketplace.com — your preview link. All features are fully functional with test data." }
     }]
   },
@@ -730,68 +738,68 @@ const tracks = [
   { section: "GITM — MVP launch", dot: "#1A6B3C" },
 
   { label:"Lead intake", sub:"Public form · Client account",
-    bars:[{ w1:5, w2:6.5, cls:"b-lead", text:"Lead intake form",
+    bars:[{ w1:6, w2:7.5, cls:"b-lead", text:"Lead intake form",
       title:"Client Lead Intake Form",
       body:"A public form that any prospective client can complete — no login required. Two sections: Business Profile (company, contact, decision-maker details) and Project Needs (requirements, budget, timeline, current systems). Submitting the form creates a client account and immediately notifies the admin team.",
       features:["Public form — no login required","Business Profile: company, size, industry, contact","Project Needs: requirements, budget, timeline","Client account created automatically on submit","Admin team notified immediately","Lead enters admin pipeline as 'New'"],
-      sprint:"Sprint 4 — Weeks 5–6", badge:"Lead Engine", badgeCls:"b-lead"
+      sprint:"Sprint 4 — Weeks 6–7", badge:"Lead Engine", badgeCls:"b-lead"
     }]
   },
 
   { label:"Admin lead management", sub:"List · Match · Approve",
-    bars:[{ w1:5, w2:6.5, cls:"b-admin", text:"Admin leads + matching",
+    bars:[{ w1:6, w2:7.5, cls:"b-admin", text:"Admin leads + matching",
       title:"Admin Lead Management & Matching",
       body:"The admin team has a full lead management console — a filterable list of all leads, and a detailed view for each one. The Match tab lets the team select the right partners based on fit, tier, and category. Partners receive a notification when they are matched to a lead.",
       features:["Lead list with filters (status, budget, category)","Lead detail: full client brief","Match tab: select partners by fit and tier","Fit labels: Strong Fit / Good Fit / Partial Fit","Status pipeline: New → Reviewing → Matched → Closed","Partner notified on match"],
-      sprint:"Sprint 4 — Weeks 5–6", badge:"Admin", badgeCls:"b-admin"
+      sprint:"Sprint 4 — Weeks 6–7", badge:"Admin", badgeCls:"b-admin"
     }]
   },
 
-  { label:"→ GITM goes live", sub:"Week 6 — revenue begins",
-    gate:true, bars:[{ w1:6, w2:6.5, gateCls:"gate-launch", text:"⚡ GITM LIVE — Week 6",
-      title:"GITM Goes Live — Week 6",
+  { label:"→ GITM goes live", sub:"Week 7 — revenue begins",
+    gate:true, bars:[{ w1:7, w2:7.5, gateCls:"gate-launch", text:"⚡ GITM LIVE — Week 7",
+      title:"GITM Goes Live — Week 7",
       body:"The full GITM commercial loop is operational. Partners can be onboarded and approved. Clients can submit project requests. The admin team can match partners to leads. Partners can purchase lead details using credits. The platform is generating revenue.",
       features:["Partner onboarding and approval — live","Client lead intake — live","Admin matching engine — live","Partner lead feed with tier access — live","Credit purchasing via Stripe — live","Platform is revenue-generating"],
-      sprint:"End of Sprint 4 — Week 6", badge:"Platform live", badgeCls:"gate-launch",
-      gate:{ title:"What goes live at Week 6", body:"Everything needed for GITM to operate commercially. Messaging and the matching UI are delivered in Sprint 8 — partner notifications are handled by email in the interim." }
+      sprint:"End of Sprint 4 — Week 7", badge:"Platform live", badgeCls:"gate-launch",
+      gate:{ title:"What goes live at Week 7", body:"Everything needed for GITM to operate commercially. Messaging and the matching UI are delivered in Sprint 8 — partner notifications are handled by email in the interim." }
     }]
   },
 
   { section: "Client portal, admin & reviews", dot: "#2A4DD0" },
 
   { label:"Client portal", sub:"Dashboard · Status · Partners",
-    bars:[{ w1:6.5, w2:9.5, cls:"b-client", text:"Client portal (full)",
+    bars:[{ w1:7.5, w2:10.5, cls:"b-client", text:"Client portal (full)",
       title:"Client Portal",
       body:"Clients who have submitted a request get their own portal. They can see exactly where their project is in the process, view the partners that have been matched to them, and communicate with the GITM team. The pipeline is shown as a five-step progress display — clear and easy to follow.",
       features:["Client login and dashboard","Five-step pipeline: Submitted → Qualifying → Matched → Intro Arranged → Closed","Matched partner cards: name, category, rating, intro status","GITM contact details clearly displayed","'Growth partner' quality badge (no pricing language shown to clients)","Client intake form available inside the portal"],
-      sprint:"Sprint 5 — Weeks 6–9", badge:"Client Portal", badgeCls:"b-client"
+      sprint:"Sprint 5 — Weeks 7–10", badge:"Client Portal", badgeCls:"b-client"
     }]
   },
 
   { label:"Reviews & check-ins", sub:"Ratings · Moderation · Nudges",
-    bars:[{ w1:6.5, w2:9.5, cls:"b-review", text:"Reviews & automated check-ins",
+    bars:[{ w1:7.5, w2:10.5, cls:"b-review", text:"Reviews & automated check-ins",
       title:"Reviews & Automated Check-ins",
       body:"Clients can submit reviews after a project. The review form asks 'What went well?' first, then improvement suggestions — this is intentional design to get balanced, useful feedback. Reviews go through a moderation queue before publishing. Automated check-ins go out to both partners and clients at Day 3 and Day 30 so the team always has visibility of project progress.",
       features:["Review form: positive question first (by design)","Five rating dimensions: Quality, Communication, Timeliness, Value, Overall","Admin moderation queue — approve before publishing","Published reviews update partner rating","Day 3: automated check-in to partner and client","Day 30: follow-up and review request if project won"],
-      sprint:"Sprint 5 — Weeks 6–9", badge:"Reviews", badgeCls:"b-review"
+      sprint:"Sprint 5 — Weeks 7–10", badge:"Reviews", badgeCls:"b-review"
     }]
   },
 
   { label:"Admin console", sub:"Dashboard · Sales · Reports",
-    bars:[{ w1:9.5, w2:11, cls:"b-admin", text:"Admin console (full)",
+    bars:[{ w1:10.5, w2:12, cls:"b-admin", text:"Admin console (full)",
       title:"Admin Console — Full Build",
       body:"The Admin Console gives the internal team full visibility of platform performance. The dashboard shows active partners, leads by status, credits issued, and platform health. Sales attribution tracks MRR per salesperson, with a partner code registry and a quick code generator. Bonus tracking is visible to the admin team only.",
       features:["Platform health dashboard","Partner count by tier","Leads by status (at a glance)","MRR per salesperson (exportable CSV)","Partner code registry with full history","Quick code generator","Bonus tracking — admin only, never shown to partners"],
-      sprint:"Sprint 6 — Weeks 9–11", badge:"Admin", badgeCls:"b-admin"
+      sprint:"Sprint 6 — Weeks 10–12", badge:"Admin", badgeCls:"b-admin"
     }]
   },
 
   { label:"→ Client review #3", sub:"Three-portal GITM to staging",
-    gate:true, bars:[{ w1:10.5, w2:11, gateCls:"gate-review", text:"Your review — Admin + Client (Wk 9–11)",
+    gate:true, bars:[{ w1:11.5, w2:12, gateCls:"gate-review", text:"Your review — Admin + Client (Wk 10–12)",
       title:"Client Review #3 — Full Three-Portal GITM",
       body:"The complete GITM platform (Partner Portal, Admin Console, Client Portal, Reviews) is deployed to staging. Your team can test the full end-to-end journey: client submits a request, admin reviews and matches, partner purchases lead, client tracks progress. Approval before the production push.",
       features:["Full GITM three-portal experience on staging","End-to-end journey testable","Admin Console with sales attribution","Client Portal with pipeline tracking","Review moderation queue","Your approval before production release"],
-      sprint:"End of Sprint 6 — Week 11", badge:"Your review", badgeCls:"gate-review",
+      sprint:"End of Sprint 6 — Week 12", badge:"Your review", badgeCls:"gate-review",
       gate:{ title:"What you're reviewing", body:"The complete GITM experience — every portal, every user journey. Messaging and matching UI follow in Sprint 8." }
     }]
   },
@@ -799,77 +807,77 @@ const tracks = [
   { section: "PAS — Platform build", dot: "#8A5200" },
 
   { label:"PAS infrastructure", sub:"Server · Odoo · Branding",
-    bars:[{ w1:9.5, w2:11, cls:"b-pas", text:"PAS infrastructure + Odoo",
+    bars:[{ w1:10.5, w2:12, cls:"b-pas", text:"PAS infrastructure + Odoo",
       title:"PAS Infrastructure & Odoo Integration",
       body:"A dedicated PAS server is set up with its own domain (pas.global) and staging environment. The Odoo integration is built — a two-way sync that keeps PAS and Odoo in step. Partner records, tier changes, won opportunities, and invoice payments all sync automatically between the two systems.",
       features:["Dedicated PAS server and domain (pas.global)","PAS staging environment (staging.pas.global)","Odoo two-way sync: partner import, status, tier, invoices","Won opportunities pushed to Odoo automatically","Invoice payment in Odoo activates partner access in PAS","Odoo sync dashboard for the admin team"],
-      sprint:"Sprint 6 — Weeks 9–11", badge:"PAS", badgeCls:"b-pas",
+      sprint:"Sprint 6 — Weeks 10–12", badge:"PAS", badgeCls:"b-pas",
       gate:{ title:"Odoo integration", body:"Changes made in PAS are reflected in Odoo within 5 minutes, and vice versa. No manual data entry between systems." }
     }]
   },
 
   { label:"PAS partner portal", sub:"Silver · Gold · Platinum",
-    bars:[{ w1:11, w2:14.5, cls:"b-pas", text:"PAS partner portal",
+    bars:[{ w1:12, w2:15.5, cls:"b-pas", text:"PAS partner portal",
       title:"PAS Partner Portal",
       body:"PAS operates as an invite-only platform. Partners are imported from Odoo and invited by the admin team — there is no public application form. Gold partners see new leads 24 hours before Silver partners. Platinum partners get first choice on top-tier opportunities with exclusive pricing, and some leads are reserved for Platinum only.",
       features:["Invite-only: partners imported from Odoo and invited","Three tiers: Silver Starter / Gold Growth / PaS Platinum","Gold: 24-hour priority access before Silver partners","Platinum: first-choice access, exclusive discount, reserved leads","Tier upgrade request flow (partner requests, admin decides)","Credit system: purchase lead details"],
-      sprint:"Sprint 7 — Weeks 11–14", badge:"PAS Partner Portal", badgeCls:"b-pas"
+      sprint:"Sprint 7 — Weeks 12–15", badge:"PAS Partner Portal", badgeCls:"b-pas"
     }]
   },
 
   { label:"PAS lead engine", sub:"BANT · Sourced · Priority",
-    bars:[{ w1:11, w2:14.5, cls:"b-pas", text:"BANT + sourced leads",
+    bars:[{ w1:12, w2:15.5, cls:"b-pas", text:"BANT + sourced leads",
       title:"PAS Lead Engine — BANT Qualified Leads",
       body:"Every lead on PAS is BANT-qualified by the admin team before it reaches partners. This means Budget is confirmed (not self-reported), Authority is identified (the decision maker is named and confirmed), Needs are documented, and Timeline is agreed. The admin team can also create leads directly from outbound BD activity.",
       features:["BANT qualification: Budget, Authority, Needs, Timeline","Admin confirms BANT before lead goes to partners","7-stage pipeline (more granular than GITM)","PAS-sourced leads: admin creates from outbound BD","Platinum-reserved flag — hidden from Silver and Gold","BANT completion visible on lead list"],
-      sprint:"Sprint 7 — Weeks 11–14", badge:"PAS Lead Engine", badgeCls:"b-pas"
+      sprint:"Sprint 7 — Weeks 12–15", badge:"PAS Lead Engine", badgeCls:"b-pas"
     }]
   },
 
-  { label:"→ PAS goes live", sub:"Week 11 — revenue begins",
-    gate:true, bars:[{ w1:14, w2:14.5, gateCls:"gate-launch", text:"⚡ PAS LIVE — Week 11",
-      title:"PAS Goes Live — Week 11",
+  { label:"→ PAS goes live", sub:"Week 12 — revenue begins",
+    gate:true, bars:[{ w1:15, w2:15.5, gateCls:"gate-launch", text:"⚡ PAS LIVE — Week 12",
+      title:"PAS Goes Live — Week 12",
       body:"The full PAS platform is operational. Partners are invited from Odoo, BANT-qualified leads are flowing, the Gold priority queue is live, Platinum reserved access is working, and credits can be purchased. PAS is generating revenue.",
       features:["Odoo import + invite onboarding — live","BANT-qualified lead pipeline — live","Gold 24-hour priority access — live","Platinum reserved opportunities — live","Credit purchasing — live","PAS is revenue-generating"],
-      sprint:"End of Sprint 7 — Week 11", badge:"Platform live", badgeCls:"gate-launch"
+      sprint:"End of Sprint 7 — Week 12", badge:"Platform live", badgeCls:"gate-launch"
     }]
   },
 
   { section: "Messaging, matching & full delivery", dot: "#B01D3A" },
 
   { label:"Matching engine", sub:"Full interface · Sprint 8",
-    bars:[{ w1:14.5, w2:16, cls:"b-msg", text:"Matching engine interface",
+    bars:[{ w1:15.5, w2:17, cls:"b-msg", text:"Matching engine interface",
       title:"Matching Engine — Full Interface",
       body:"The full matching interface is delivered. The admin team can filter partners by category, geography, budget, and tier, view fit scores (Strong / Good / Partial), and confirm matches with a single action. On confirmation, a message thread is automatically created between the admin team and the matched partner.",
       features:["Partner filter: category, geography, budget, tier","Fit labels: Strong Fit / Good Fit / Partial Fit","Confirm match — one action","Message thread auto-created on match","Works across both GITM and PAS","Tier priority: Growth and Platinum surfaced first"],
-      sprint:"Sprint 8 — Weeks 14–16", badge:"Matching", badgeCls:"b-msg"
+      sprint:"Sprint 8 — Weeks 15–17", badge:"Matching", badgeCls:"b-msg"
     }]
   },
 
   { label:"Messaging", sub:"GITM ↔ Partners · PAS ↔ Partners",
-    bars:[{ w1:14.5, w2:16, cls:"b-msg", text:"In-platform messaging",
+    bars:[{ w1:15.5, w2:17, cls:"b-msg", text:"In-platform messaging",
       title:"In-Platform Messaging",
       body:"A structured two-lane messaging system for both platforms. GITM teams can message partners and clients separately — and the same for PAS. Partners and clients never message each other directly; the team acts as the intermediary. Every conversation is linked to the relevant lead or account for context.",
       features:["GITM ↔ Partner messaging","GITM ↔ Client messaging","PAS ↔ Partner messaging","PAS ↔ Client messaging","Threads linked to leads and accounts","Real-time delivery","Email notification for unread messages","Read / unread tracking"],
-      sprint:"Sprint 8 — Weeks 14–16", badge:"Messaging", badgeCls:"b-msg"
+      sprint:"Sprint 8 — Weeks 15–17", badge:"Messaging", badgeCls:"b-msg"
     }]
   },
 
   { label:"Security & delivery", sub:"Audit · Testing · Handover",
-    bars:[{ w1:14.5, w2:16, cls:"b-admin", text:"Security & platform hardening",
+    bars:[{ w1:15.5, w2:17, cls:"b-admin", text:"Security & platform hardening",
       title:"Security Audit & Full Platform Delivery",
       body:"Before the final handover, the platform goes through a full security audit, load testing (to confirm it handles the expected number of concurrent users), and a complete regression test across both platforms. The sales dashboards are finalised and all documentation is prepared.",
       features:["Full security audit (OWASP standards)","Load testing — concurrent user simulation","Complete regression testing (both platforms)","Payment security verification (Stripe)","Sales dashboards finalised","Full platform documentation"],
-      sprint:"Sprint 8 — Weeks 14–16", badge:"Delivery", badgeCls:"b-admin"
+      sprint:"Sprint 8 — Weeks 15–17", badge:"Delivery", badgeCls:"b-admin"
     }]
   },
 
-  { label:"→ Full delivery", sub:"Week 16 — both platforms complete",
-    gate:true, bars:[{ w1:15.5, w2:16, gateCls:"gate-full", text:"✓ Full delivery — Week 16",
-      title:"Full Delivery — Week 16",
-      body:"Both platforms are fully delivered, security-tested, and live. Every feature across GITM and PAS is operational. The 16-week commitment is met in full.",
-      features:["GITM — all features live","PAS — all features live","Messaging and matching — live","Reviews, milestones, sales dashboards — live","Security hardened and load tested","Full handover — 16-week commitment met"],
-      sprint:"End of Sprint 8 — Week 16", badge:"Delivered", badgeCls:"gate-full"
+  { label:"→ Full delivery", sub:"Week 17 — both platforms complete",
+    gate:true, bars:[{ w1:16.5, w2:17, gateCls:"gate-full", text:"✓ Full delivery — Week 17",
+      title:"Full Delivery — Week 17",
+      body:"Both platforms are fully delivered, security-tested, and live. Every feature across GITM and PAS is operational. The 17-week commitment is met in full.",
+      features:["GITM — all features live","PAS — all features live","Messaging and matching — live","Reviews, milestones, sales dashboards — live","Security hardened and load tested","Full handover — 17-week commitment met"],
+      sprint:"End of Sprint 8 — Week 17", badge:"Delivered", badgeCls:"gate-full"
     }]
   },
 
@@ -877,11 +885,11 @@ const tracks = [
 ];
 
 const milestones = {
-  4:  { label:"Partner\nPortal\nreview", cls:"d-blue",  title:"Your Review — Partner Portal (Week 4)", body:"Full GITM Partner Portal on staging for your review and approval." },
-  6:  { label:"GITM\nlive",              cls:"d-green", title:"GITM Live — Week 6",                   body:"Revenue loop operational. Partners, leads, and credit purchasing all live." },
-  9:  { label:"Client\nPortal\nreview",  cls:"d-blue",  title:"Your Review — Three-Portal GITM (Week 9–11)", body:"Full three-portal GITM experience on staging for your review." },
-  11: { label:"PAS\nlive",               cls:"d-amber", title:"PAS Live — Week 11",                   body:"PAS platform operational. Odoo sync, BANT leads, tier access, credits all live." },
-  16: { label:"Full\ndelivery",          cls:"d-rose",  title:"Full Delivery — Week 16",              body:"Both platforms complete. All features delivered. 16-week commitment met." },
+  5:  { label:"Partner\nPortal\nreview", cls:"d-blue",  title:"Your Review — Partner Portal (Week 5)", body:"Full GITM Partner Portal on staging for your review and approval." },
+  7:  { label:"GITM\nlive",              cls:"d-green", title:"GITM Live — Week 7",                   body:"Revenue loop operational. Partners, leads, and credit purchasing all live." },
+  10: { label:"Client\nPortal\nreview",  cls:"d-blue",  title:"Your Review — Three-Portal GITM (Week 10–12)", body:"Full three-portal GITM experience on staging for your review." },
+  12: { label:"PAS\nlive",               cls:"d-amber", title:"PAS Live — Week 12",                   body:"PAS platform operational. Odoo sync, BANT leads, tier access, credits all live." },
+  17: { label:"Full\ndelivery",          cls:"d-rose",  title:"Full Delivery — Week 17",              body:"Both platforms complete. All features delivered. 17-week commitment met." },
 };
 
 // ── Render ────────────────────────────────────────────────────────
@@ -927,9 +935,9 @@ for (let w = 1; w <= WEEKS; w++) {
   const d = document.createElement('div');
   let cls = 'ruler-cell';
   let txt = `W${w}`;
-  if (w===6)  { cls += ' hi-green'; txt = 'W6 ⚡'; }
-  if (w===11) { cls += ' hi-amber'; txt = 'W11 ⚡'; }
-  if (w===16) { cls += ' hi-rose';  txt = 'W16 ✓'; }
+  if (w===7)  { cls += ' hi-green'; txt = 'W7 ⚡'; }
+  if (w===12) { cls += ' hi-amber'; txt = 'W12 ⚡'; }
+  if (w===17) { cls += ' hi-rose';  txt = 'W17 ✓'; }
   d.className = cls;
   d.textContent = txt;
   ruler.appendChild(d);
